@@ -1,0 +1,8 @@
+{
+    "chat.tools.terminal.autoApprove": {
+        "/^gofmt -w main\\.go internal/config/config\\.go internal/truck/service\\.go; go build \\./\\.\\.\\.$/": {
+            "approve": true,
+            "matchCommandLine": true
+        }
+    }
+}
